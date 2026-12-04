@@ -25,6 +25,7 @@ const CITIES_AVAILABLE: { region: string; cities: { name: string; count: number 
       { name: "Mexico City, Mexico", count: 12 },
       { name: "Toronto, Canada", count: 19 },
       { name: "Portland, OR", count: 20 },
+      { name: "Vancouver, Canada", count: 20 },
     ],
   },
   {
@@ -45,7 +46,10 @@ const CITIES_AVAILABLE: { region: string; cities: { name: string; count: number 
   },
   {
     region: "Oceania",
-    cities: [{ name: "Sydney, Australia", count: 20 }],
+    cities: [
+      { name: "Sydney, Australia", count: 20 },
+      { name: "Melbourne, Australia", count: 20 },
+    ],
   },
 ];
 
