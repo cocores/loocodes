@@ -246,6 +246,7 @@ struct AboutView: View {
     ]
     private let asia: [CityCount] = [
         CityCount(name: "Tokyo, Japan", count: 17),
+        CityCount(name: "Taipei, Taiwan", count: 20),
     ]
     private let oceania: [CityCount] = [
         CityCount(name: "Sydney, Australia", count: 20),

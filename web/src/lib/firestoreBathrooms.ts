@@ -35,6 +35,7 @@ import {
   SHEFFIELD_TOILETS,
   ST_LOUIS_TOILETS,
   SYDNEY_TOILETS,
+  TAIPEI_TOILETS,
   TOKYO_TOILETS,
   TORONTO_TOILETS,
   VANCOUVER_TOILETS,
@@ -166,6 +167,7 @@ async function ensureSeeded(): Promise<void> {
     ...DUBLIN_TOILETS,
     ...SHEFFIELD_TOILETS,
     ...BRISBANE_TOILETS,
+    ...TAIPEI_TOILETS,
   ]) {
     if (!existingIds.has(toilet.id)) {
       batch.set(doc(db, COLLECTION, toilet.id), withVoteFields(toilet));

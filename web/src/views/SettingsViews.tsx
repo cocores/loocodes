@@ -44,7 +44,10 @@ const CITIES_AVAILABLE: { region: string; cities: { name: string; count: number 
   },
   {
     region: "Asia",
-    cities: [{ name: "Tokyo, Japan", count: 17 }],
+    cities: [
+      { name: "Tokyo, Japan", count: 17 },
+      { name: "Taipei, Taiwan", count: 20 },
+    ],
   },
   {
     region: "Oceania",
