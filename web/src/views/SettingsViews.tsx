@@ -38,6 +38,8 @@ const CITIES_AVAILABLE: { region: string; cities: { name: string; count: number 
       { name: "Barcelona, Spain", count: 12 },
       { name: "Lisbon, Portugal", count: 5 },
       { name: "Athens, Greece", count: 4 },
+      { name: "Dublin, Ireland", count: 18 },
+      { name: "Sheffield, UK", count: 20 },
     ],
   },
   {
@@ -49,6 +51,7 @@ const CITIES_AVAILABLE: { region: string; cities: { name: string; count: number 
     cities: [
       { name: "Sydney, Australia", count: 20 },
       { name: "Melbourne, Australia", count: 20 },
+      { name: "Brisbane, Australia", count: 19 },
     ],
   },
 ];

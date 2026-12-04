@@ -153,7 +153,8 @@ service cloud.firestore {
           'stl_forestpark', 'stl_parksrec', 'barcelona_opendata', 'lisboa_opendata',
           'athens_opendata', 'cdmx_opendata', 'toronto_opendata',
           'tokyo_opendata', 'portland_opendata', 'sydney_opendata',
-          'melbourne_opendata', 'vancouver_opendata',
+          'melbourne_opendata', 'vancouver_opendata', 'dublin_opendata',
+          'sheffield_opendata', 'brisbane_opendata',
         ];
       }
 

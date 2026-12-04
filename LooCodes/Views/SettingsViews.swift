@@ -241,6 +241,8 @@ struct AboutView: View {
         CityCount(name: "Barcelona, Spain", count: 12),
         CityCount(name: "Lisbon, Portugal", count: 5),
         CityCount(name: "Athens, Greece", count: 4),
+        CityCount(name: "Dublin, Ireland", count: 18),
+        CityCount(name: "Sheffield, UK", count: 20),
     ]
     private let asia: [CityCount] = [
         CityCount(name: "Tokyo, Japan", count: 17),
@@ -248,6 +250,7 @@ struct AboutView: View {
     private let oceania: [CityCount] = [
         CityCount(name: "Sydney, Australia", count: 20),
         CityCount(name: "Melbourne, Australia", count: 20),
+        CityCount(name: "Brisbane, Australia", count: 19),
     ]
     private var totalCities: Int { northAmerica.count + europe.count + asia.count + oceania.count }
 
