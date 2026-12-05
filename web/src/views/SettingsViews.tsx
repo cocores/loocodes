@@ -26,6 +26,7 @@ const CITIES_AVAILABLE: { region: string; cities: { name: string; count: number 
       { name: "Toronto, Canada", count: 19 },
       { name: "Portland, OR", count: 20 },
       { name: "Vancouver, Canada", count: 20 },
+      { name: "Seattle, WA", count: 20 },
     ],
   },
   {
@@ -40,6 +41,7 @@ const CITIES_AVAILABLE: { region: string; cities: { name: string; count: number 
       { name: "Athens, Greece", count: 4 },
       { name: "Dublin, Ireland", count: 18 },
       { name: "Sheffield, UK", count: 20 },
+      { name: "Munich, Germany", count: 20 },
     ],
   },
   {
@@ -47,6 +49,7 @@ const CITIES_AVAILABLE: { region: string; cities: { name: string; count: number 
     cities: [
       { name: "Tokyo, Japan", count: 17 },
       { name: "Taipei, Taiwan", count: 20 },
+      { name: "Hong Kong", count: 20 },
     ],
   },
   {
