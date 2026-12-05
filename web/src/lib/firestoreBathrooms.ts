@@ -28,6 +28,7 @@ import {
   MIAMI_TOILETS,
   NYC_PARKS_TOILETS,
   PARIS_TOILETS,
+  PERTH_TOILETS,
   PORTLAND_TOILETS,
   ROME_TOILETS,
   SAN_FRANCISCO_TOILETS,
@@ -168,6 +169,7 @@ async function ensureSeeded(): Promise<void> {
     ...SHEFFIELD_TOILETS,
     ...BRISBANE_TOILETS,
     ...TAIPEI_TOILETS,
+    ...PERTH_TOILETS,
   ]) {
     if (!existingIds.has(toilet.id)) {
       batch.set(doc(db, COLLECTION, toilet.id), withVoteFields(toilet));

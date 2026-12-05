@@ -55,6 +55,7 @@ const CITIES_AVAILABLE: { region: string; cities: { name: string; count: number 
       { name: "Sydney, Australia", count: 20 },
       { name: "Melbourne, Australia", count: 20 },
       { name: "Brisbane, Australia", count: 19 },
+      { name: "Perth, Australia", count: 20 },
     ],
   },
 ];

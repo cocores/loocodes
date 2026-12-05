@@ -155,6 +155,7 @@ service cloud.firestore {
           'tokyo_opendata', 'portland_opendata', 'sydney_opendata',
           'melbourne_opendata', 'vancouver_opendata', 'dublin_opendata',
           'sheffield_opendata', 'brisbane_opendata', 'taipei_opendata',
+          'perth_opendata',
         ];
       }
 
