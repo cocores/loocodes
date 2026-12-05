@@ -12,12 +12,16 @@ import {
 } from "firebase/firestore";
 import { getDb } from "./firebase";
 import {
+  ADELAIDE_TOILETS,
   ATHENS_TOILETS,
   BARCELONA_TOILETS,
   BERLIN_TOILETS,
   BRISBANE_TOILETS,
+  CANBERRA_TOILETS,
+  DARWIN_TOILETS,
   DENVER_TOILETS,
   DUBLIN_TOILETS,
+  HOBART_TOILETS,
   KANSAS_CITY_KS_TOILETS,
   KANSAS_CITY_MO_TOILETS,
   LISBON_TOILETS,
@@ -170,6 +174,10 @@ async function ensureSeeded(): Promise<void> {
     ...BRISBANE_TOILETS,
     ...TAIPEI_TOILETS,
     ...PERTH_TOILETS,
+    ...ADELAIDE_TOILETS,
+    ...CANBERRA_TOILETS,
+    ...HOBART_TOILETS,
+    ...DARWIN_TOILETS,
   ]) {
     if (!existingIds.has(toilet.id)) {
       batch.set(doc(db, COLLECTION, toilet.id), withVoteFields(toilet));

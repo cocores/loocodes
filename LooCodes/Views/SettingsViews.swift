@@ -253,6 +253,10 @@ struct AboutView: View {
         CityCount(name: "Melbourne, Australia", count: 20),
         CityCount(name: "Brisbane, Australia", count: 19),
         CityCount(name: "Perth, Australia", count: 20),
+        CityCount(name: "Adelaide, Australia", count: 20),
+        CityCount(name: "Canberra, Australia", count: 8),
+        CityCount(name: "Hobart, Australia", count: 14),
+        CityCount(name: "Darwin, Australia", count: 16),
     ]
     private var totalCities: Int { northAmerica.count + europe.count + asia.count + oceania.count }
 
