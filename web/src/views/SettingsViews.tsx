@@ -42,6 +42,8 @@ const CITIES_AVAILABLE: { region: string; cities: { name: string; count: number 
       { name: "Dublin, Ireland", count: 18 },
       { name: "Sheffield, UK", count: 20 },
       { name: "Munich, Germany", count: 20 },
+      { name: "Malmö, Sweden", count: 20 },
+      { name: "Stavanger, Norway", count: 20 },
     ],
   },
   {
