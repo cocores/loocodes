@@ -51,6 +51,7 @@ import {
   VANCOUVER_TOILETS,
   WASHINGTON_DC_TOILETS,
   ZOHRAN_TOILETS,
+  ZURICH_TOILETS,
 } from "../store/seed";
 import { BATHROOM_TYPES, type Bathroom, type BathroomSuggestion, type NewBathroom } from "../types";
 
@@ -188,6 +189,7 @@ async function ensureSeeded(): Promise<void> {
     ...HONG_KONG_TOILETS,
     ...MALMO_TOILETS,
     ...STAVANGER_TOILETS,
+    ...ZURICH_TOILETS,
   ]) {
     if (!existingIds.has(toilet.id)) {
       batch.set(doc(db, COLLECTION, toilet.id), withVoteFields(toilet));
