@@ -17,6 +17,7 @@ import {
   BARCELONA_TOILETS,
   BERLIN_TOILETS,
   BRISBANE_TOILETS,
+  BRUSSELS_TOILETS,
   CANBERRA_TOILETS,
   DARWIN_TOILETS,
   DENVER_TOILETS,
@@ -190,6 +191,7 @@ async function ensureSeeded(): Promise<void> {
     ...MALMO_TOILETS,
     ...STAVANGER_TOILETS,
     ...ZURICH_TOILETS,
+    ...BRUSSELS_TOILETS,
   ]) {
     if (!existingIds.has(toilet.id)) {
       batch.set(doc(db, COLLECTION, toilet.id), withVoteFields(toilet));

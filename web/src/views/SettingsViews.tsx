@@ -45,6 +45,7 @@ const CITIES_AVAILABLE: { region: string; cities: { name: string; count: number 
       { name: "Malmö, Sweden", count: 20 },
       { name: "Stavanger, Norway", count: 20 },
       { name: "Zurich, Switzerland", count: 20 },
+      { name: "Brussels, Belgium", count: 20 },
     ],
   },
   {
